@@ -16,12 +16,17 @@
 	display: none;
 }
 
+.markdown-body pre > code {
+	padding: 0 !important;
+}
+
 li[data-testid="commit-row-item"] code,
 [class^="CommitHeader-module__commitMessageContainer"] code,
 [class^="LatestCommit-module__Box"] code,
 [class*="PinnedIssue-module__Link"] code,
 [class*="Table-module__Box"] code,
 [class*="prc-PageHeader-Title"] code,
+.react-directory-commit-message code,
 .TimelineItem code code,
 .TimelineItem-body .Box code,
 .markdown-body code,
@@ -31,4 +36,12 @@ li[data-testid="commit-row-item"] code,
 	padding: 0 3px !important;
 	border-radius: 5px;
 	background-color: color-mix(in srgb, currentColor 5%, transparent)
+}
+
+.markdown-body p > a > img {
+	margin-block: unset !important;
+}
+
+.snippet-clipboard-content {
+	border-radius: 8px;
 }
