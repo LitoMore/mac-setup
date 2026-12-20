@@ -50,18 +50,15 @@ It's a free and open-source software package management system that simplifies t
 
 Follow https://brew.sh to install.
 
-### Fira Code
+### Maple Mono NF CN
 
-It's a free monospaced font containing ligatures for common programming multi-charactor combinations.
-
-Run these commands below to install:
+Maple Mono NF CN is a monospaced font with programming ligatures, Nerd Fonts icons, and Chinese character support.
 
 ```sh
-brew tap homebrew/cask-fonts
-brew install --cask font-fira-code
+brew install --cask font-maple-mono-nf-cn
 ```
 
-See https://github.com/tonsky/FiraCode for more details.
+See https://github.com/subframe7536/maple-font for more details.
 
 ### Pure
 

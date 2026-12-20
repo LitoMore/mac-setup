@@ -44,8 +44,6 @@
   },
   "files.insertFinalNewline": true,
   "git.autofetch": true,
-  // "editor.fontFamily": "FiraCode-Retina, 'SimpleIconsFit', Menlo, Monaco, 'Courier New', monospace",
-  // "editor.fontLigatures": "'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'zero', 'onum'",
   "git.blame.editorDecoration.enabled": true,
   // "git.blame.statusBarItem.enabled": true,
   "git.ignoreMissingGitWarning": true,
